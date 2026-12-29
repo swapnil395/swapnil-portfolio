@@ -23,11 +23,33 @@ const projects = [
     technologies: ["HTML", "CSS", "JavaScript", "OpenWeather API"],
     image: "/images/projects/weather-app.png",
     imageAlt: "Weather Forecasting System screenshot",
-    github: "https://github.com/swapnil395/Weather-Forecasting-System",
+    github:
+      "https://github.com/swapnil395/Weather-Forecasting-System",
     status: "REPOSITORY AVAILABLE",
   },
   {
     number: "03",
+    category: "AI / FULL-STACK WEB APP",
+    icon: "🎓",
+    title: "CampusAI – Lost & Found Portal",
+    description:
+      "An AI-assisted campus lost and found management platform that helps students report misplaced belongings, discover potential matches, submit ownership claims, and track claim status through an administrative verification workflow.",
+    technologies: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "SQL",
+      "Hatchable AI",
+      "Email OTP",
+    ],
+    image: "/images/projects/campusai.png",
+    imageAlt: "CampusAI Lost and Found Portal screenshot",
+    github:
+      "https://github.com/swapnil395/CampusAI-Lost-and-Found-Portal",
+    status: "REPOSITORY AVAILABLE",
+  },
+  {
+    number: "04",
     category: "INTERACTIVE WEB APP",
     icon: "🧩",
     title: "Riddle Game",
