@@ -15,7 +15,7 @@ import Footer from "./components/Footer";
 import "./components/Footer.css";
 
 import "./App.css";
-
+import SwapnilAI from "./components/SwapnilAI";
 function App() {
   return (
     <div className="portfolio">
@@ -299,6 +299,9 @@ function App() {
 
       {/* Footer */}
       <Footer />
+
+      {/* Swapnil AI Assistant */}
+      <SwapnilAI />
     </div>
   );
 }
